@@ -23,5 +23,5 @@ professional software development practices, workflows, and standards.
 
 ## Communications
 
-- Studio Announcements
-- Technical Support
+- [Studio Discussions](https://github.com/orgs/MVHS-NAME-S27/discussions)
+
