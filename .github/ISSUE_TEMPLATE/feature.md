@@ -1,6 +1,6 @@
 
 ---
-name: Feature
+name: Feature  
 about: Propose new functionality for the project.
 ---
 
