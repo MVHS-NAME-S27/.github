@@ -12,7 +12,7 @@ professional software development practices, workflows, and standards.
 ## Studio Resources
 
 - [Studio Handbook](https://github.com/MVHS-NAME-S27/studio-handbook)
-- Technical Reference
+- [Technical Reference](https://github.com/MVHS-NAME-S27/technical-reference)
 - Development Tools
 
 ## Production
