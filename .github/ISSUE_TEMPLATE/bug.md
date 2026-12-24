@@ -1,6 +1,6 @@
 
 ---
-name: Bug
+name: Bug  
 about: Report unintended or incorrect behavior.
 ---
 
